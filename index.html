@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Operator OS</title>
+  <meta name="description" content="Plan your creator outreach intelligently. Upload your creator list, set your daily pace, and Operator OS auto-generates a full outreach calendar." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── Background layer ── -->
+  <div id="bg-layer" aria-hidden="true">
+    <div class="line-grid"></div>
+    <div class="noise-overlay"></div>
+    <div class="hero-glow-red blob-1"></div>
+    <div class="hero-glow-red blob-2"></div>
+    <div class="hero-glow-red blob-3"></div>
+    <div class="vertical-beam"></div>
+  </div>
+
+  <!-- ── Nav ── -->
+  <header>
+    <div class="nav-inner">
+      <a href="#" class="nav-brand">
+        <img src="OperatorOS_Logo.png" alt="Operator OS logo" />
+        <span>Operator OS</span>
+      </a>
+
+      <a href="https://whop.com/checkout/plan_bf6z6lc3hfzUO" target="_blank" rel="noopener noreferrer" class="btn-open-app">
+        Open App
+        <!-- ArrowRight icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- ── Hero ── -->
+  <section class="hero-section">
+    <div class="hero-inner">
+
+      <!-- Badge -->
+      <div class="hero-badge fade-up fade-up-delay-0">
+        <span class="badge-dot"></span>
+        Whop Creator Outreach App
+      </div>
+
+      <!-- Headline -->
+      <h1 class="hero-h1 fade-up fade-up-delay-1">
+        Plan Your Creator<br />
+        <span class="gradient-headline">Outreach Intelligently.</span>
+      </h1>
+
+      <!-- Subtext -->
+      <p class="hero-sub fade-up fade-up-delay-2">
+        Upload your creator list, set your daily pace, and Operator OS auto-generates
+        a full outreach calendar with built-in follow-up reminders, no spreadsheet required.
+      </p>
+
+      <!-- CTAs -->
+      <div class="hero-ctas fade-up fade-up-delay-3">
+        <a href="https://whop.com/checkout/plan_bf6z6lc3hfzUO" target="_blank" rel="noopener noreferrer" class="btn-primary-hero">
+          Get Operator OS now
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+          </svg>
+        </a>
+        <a href="#features" class="btn-secondary-hero">
+          See how it works
+        </a>
+      </div>
+
+      <!-- Feature highlights -->
+      <p class="hero-highlights fade-up fade-up-delay-4">
+        PDF import · Auto daily planner · Built-in follow-up scheduling · 100% Whop native
+      </p>
+    </div>
+
+    <!-- App preview card -->
+    <div class="preview-wrapper">
+      <div class="preview-float">
+        <div class="preview-card">
+
+          <!-- Window chrome -->
+          <div class="window-chrome">
+            <div class="dot-red"></div>
+            <div class="dot-yellow"></div>
+            <div class="dot-green"></div>
+            <span class="window-url">operator-os.apps.whop.com</span>
+          </div>
+
+          <!-- Stats row -->
+          <div class="preview-stats">
+            <div class="stat-card">
+              <div class="stat-value" style="color:#B82601">170</div>
+              <div class="stat-label">Total Creators</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value" style="color:#813772">10</div>
+              <div class="stat-label">Today's Outreach</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value" style="color:#062F4F">40</div>
+              <div class="stat-label">Outreached</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-value" style="color:#B82601">13</div>
+              <div class="stat-label">Upcoming Days</div>
+            </div>
+          </div>
+
+          <!-- Day rows -->
+          <div class="preview-days">
+
+            <!-- Day 1 (active / today) -->
+            <div class="day-row active">
+              <div class="day-left">
+                <div class="day-icon">★</div>
+                <span class="day-label" id="day-label-1">Today · Day 1</span>
+              </div>
+              <div class="day-tags">
+                <span class="tag-outreach">10 outreach</span>
+              </div>
+            </div>
+
+            <!-- Day 2 -->
+            <div class="day-row">
+              <div class="day-left">
+                <div class="day-icon">2</div>
+                <span class="day-label" id="day-label-2">Tomorrow · Day 2</span>
+              </div>
+              <div class="day-tags">
+                <span class="tag-outreach">10 outreach</span>
+              </div>
+            </div>
+
+            <!-- Day 3 -->
+            <div class="day-row">
+              <div class="day-left">
+                <div class="day-icon">3</div>
+                <span class="day-label" id="day-label-3">Day 3</span>
+              </div>
+              <div class="day-tags">
+                <span class="tag-outreach">10 outreach</span>
+              </div>
+            </div>
+
+            <!-- Day 4 -->
+            <div class="day-row">
+              <div class="day-left">
+                <div class="day-icon">4</div>
+                <span class="day-label" id="day-label-4">Day 4</span>
+              </div>
+              <div class="day-tags">
+                <span class="tag-outreach">10 outreach</span>
+                <span class="tag-followup">10 follow-ups</span>
+              </div>
+            </div>
+
+          </div><!-- /preview-days -->
+        </div><!-- /preview-card -->
+      </div><!-- /preview-float -->
+      <div class="preview-glow"></div>
+    </div><!-- /preview-wrapper -->
+  </section>
+
+  <!-- ── Features ── -->
+  <section id="features" class="features-section">
+    <div class="section-inner-lg">
+
+      <div class="section-header scroll-fade-up">
+        <p class="section-eyebrow" style="color:#B82601">Everything you need</p>
+        <h2 class="section-h2">Built for creator outreach at scale</h2>
+      </div>
+
+      <div class="features-grid">
+
+        <!-- Smart Creator Import -->
+        <div class="feature-card scroll-fade-up" style="transition-delay:0s">
+          <div class="feature-icon" style="background:rgba(184,38,1,0.13)">
+            <!-- Users icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="#B82601" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Smart Creator Import</h3>
+          <p class="feature-desc">Paste a PDF from an agency or add creators manually. Followers, engagement rate, profile links, all captured.</p>
+        </div>
+
+        <!-- Auto Daily Planning -->
+        <div class="feature-card scroll-fade-up" style="transition-delay:0.1s">
+          <div class="feature-icon" style="background:rgba(129,55,114,0.13)">
+            <!-- Calendar icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="#813772" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="18" height="18" x="3" y="4" rx="2" ry="2"/>
+              <line x1="16" x2="16" y1="2" y2="6"/>
+              <line x1="8"  x2="8"  y1="2" y2="6"/>
+              <line x1="3"  x2="21" y1="10" y2="10"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Auto Daily Planning</h3>
+          <p class="feature-desc">170 creators, 10/day? Done. Operator OS splits them into 17 days automatically and builds your calendar.</p>
+        </div>
+
+        <!-- Follow-up Reminders -->
+        <div class="feature-card scroll-fade-up" style="transition-delay:0.2s">
+          <div class="feature-icon" style="background:rgba(74,127,165,0.13)">
+            <!-- TrendingUp icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="#4a7fa5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/>
+              <polyline points="16 7 22 7 22 13"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Follow-up Reminders</h3>
+          <p class="feature-desc">Set a follow-up interval like 5 days and every creator gets a follow-up task scheduled automatically.</p>
+        </div>
+
+        <!-- Progress Tracking -->
+        <div class="feature-card scroll-fade-up" style="transition-delay:0.3s">
+          <div class="feature-icon" style="background:rgba(184,38,1,0.13)">
+            <!-- CheckCircle icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="#B82601" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+              <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Progress Tracking</h3>
+          <p class="feature-desc">Mark outreach and follow-ups as done with one click. See overall progress and completion rate at a glance.</p>
+        </div>
+
+        <!-- PDF Parser -->
+        <div class="feature-card scroll-fade-up" style="transition-delay:0.4s">
+          <div class="feature-icon" style="background:rgba(129,55,114,0.13)">
+            <!-- FileText icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="#813772" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" x2="8" y1="13" y2="13"/>
+              <line x1="16" x2="8" y1="17" y2="17"/>
+              <polyline points="10 9 9 9 8 9"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">PDF Parser</h3>
+          <p class="feature-desc">Upload a PDF containing creator handles, follower counts, and engagement rates. Auto-parsed and ready.</p>
+        </div>
+
+        <!-- Whop Native -->
+        <div class="feature-card scroll-fade-up" style="transition-delay:0.5s">
+          <div class="feature-icon" style="background:rgba(74,127,165,0.13)">
+            <!-- BarChart3 icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+              stroke="#4a7fa5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3v18h18"/>
+              <path d="M18 17V9"/>
+              <path d="M13 17V5"/>
+              <path d="M8 17v-3"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Whop Native</h3>
+          <p class="feature-desc">Built as a Whop app. Runs inside your Whop dashboard, no separate login, no extra tools.</p>
+        </div>
+
+      </div><!-- /features-grid -->
+    </div>
+  </section>
+
+  <!-- ── How it works ── -->
+  <section id="how-it-works" class="how-section">
+    <div class="section-inner-md">
+
+      <div class="section-header scroll-fade-up">
+        <p class="section-eyebrow" style="color:#813772">Simple workflow</p>
+        <h2 class="section-h2">How it works</h2>
+      </div>
+
+      <div class="steps-list">
+
+        <div class="step-row scroll-fade-up" style="transition-delay:0s">
+          <div class="step-num">01</div>
+          <div>
+            <p class="step-title">Add your creators</p>
+            <p class="step-desc">Import a PDF or add creators manually with their handle, followers, and engagement rate.</p>
+          </div>
+        </div>
+
+        <div class="step-row scroll-fade-up" style="transition-delay:0.1s">
+          <div class="step-num">02</div>
+          <div>
+            <p class="step-title">Set your pace</p>
+            <p class="step-desc">Choose how many creators to reach out to per day and after how many days to follow up.</p>
+          </div>
+        </div>
+
+        <div class="step-row scroll-fade-up" style="transition-delay:0.2s">
+          <div class="step-num">03</div>
+          <div>
+            <p class="step-title">Follow your plan</p>
+            <p class="step-desc">Operator OS generates a day-by-day calendar. Mark tasks done as you go.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Stats ── -->
+  <section class="stats-section">
+    <div class="stats-inner">
+      <div class="scroll-fade-up" style="transition-delay:0s">
+        <div class="stat-val">Endless</div>
+        <div class="stat-lbl">Creators per plan</div>
+      </div>
+      <div class="scroll-fade-up" style="transition-delay:0.11s">
+        <div class="stat-val">Up to 50/day</div>
+        <div class="stat-lbl">Outreach pace</div>
+      </div>
+      <div class="scroll-fade-up" style="transition-delay:0.22s">
+        <div class="stat-val">Up to 30-day</div>
+        <div class="stat-lbl">Follow-up window</div>
+      </div>
+      <div class="scroll-fade-up" style="transition-delay:0.33s">
+        <div class="stat-val">100%</div>
+        <div class="stat-lbl">Whop native</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <section id="pricing" class="cta-section">
+    <div class="cta-glow" aria-hidden="true"></div>
+    <div class="cta-inner">
+      <h2 class="cta-h2 scroll-fade-up" style="transition-delay:0s">
+        Start organizing your<br />
+        <span class="gradient-text">outreach today.</span>
+      </h2>
+      <p class="cta-sub scroll-fade-up" style="transition-delay:0.11s">
+        Available on Whop. No spreadsheets. No chaos.
+      </p>
+      <div class="scroll-fade-up" style="transition-delay:0.22s">
+        <a href="https://whop.com/checkout/plan_bf6z6lc3hfzUO" target="_blank" rel="noopener noreferrer" class="btn-cta">
+          Get Operator OS now
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-icon">
+          <!-- Zap icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+          </svg>
+        </div>
+        <span class="footer-name">Operator OS</span>
+      </div>
+      <p class="footer-copy">
+        A Whop app by PFH Studios · <span id="year"></span>
+      </p>
+      <div class="footer-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="imprint.html">Imprint</a>
+        <a href="https://whop.com" target="_blank" rel="noopener noreferrer">Powered by Whop</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ── Year ──────────────────────────────────────────────────────────────────
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ── Dynamic day labels in preview card ───────────────────────────────────
+    (function () {
+      const days = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+      const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+      function fmt(date) {
+        return days[date.getDay()] + ', ' + months[date.getMonth()] + ' ' + date.getDate();
+      }
+
+      const today    = new Date();
+      const tomorrow = new Date(today); tomorrow.setDate(today.getDate() + 1);
+      const day3     = new Date(today); day3.setDate(today.getDate() + 2);
+      const day4     = new Date(today); day4.setDate(today.getDate() + 3);
+
+      document.getElementById('day-label-1').textContent = 'Today · Day 1';
+      document.getElementById('day-label-2').textContent = 'Tomorrow · Day 2';
+      document.getElementById('day-label-3').textContent = fmt(day3) + ' · Day 3';
+      document.getElementById('day-label-4').textContent = fmt(day4) + ' · Day 4';
+    })();
+
+    // ── Scroll-triggered fade-up animations ──────────────────────────────────
+    (function () {
+      var els = document.querySelectorAll('.scroll-fade-up');
+      if (!('IntersectionObserver' in window)) {
+        els.forEach(function (el) { el.classList.add('visible'); });
+        return;
+      }
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '-80px 0px' });
+
+      els.forEach(function (el) { observer.observe(el); });
+    })();
+  </script>
+</body>
+</html>
